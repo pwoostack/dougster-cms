@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_global_seos",
+  "info": {
+    "displayName": "SEO",
+    "icon": "arrowUp"
+  },
+  "options": {},
+  "attributes": {
+    "Meta_Titre": {
+      "type": "string"
+    },
+    "Meta_Description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
